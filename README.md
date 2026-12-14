@@ -8,9 +8,11 @@
 
 ## Overview
 
-My professional engineering experience includes the development of custom measurement, control and test automation equipment for research and development applications.
+My professional engineering experience includes the independent development and deployment of custom embedded measurement, control and test automation equipment for research and development applications.
 
-My work spans the complete engineering lifecycle, from identifying technical requirements and evaluating possible solutions to hardware development, embedded firmware, application software, system integration, verification and deployment.
+I take responsibility for the complete engineering lifecycle, from identifying technical needs and defining system requirements to designing electronics, implementing real-time firmware, developing operator software, integrating subsystems and performing functional verification.
+
+My work focuses on delivering practical engineering solutions that enable new testing capabilities while balancing technical requirements, available resources, development time and operational reliability.
 
 ## Scope of Responsibility
 
